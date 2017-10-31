@@ -11,7 +11,7 @@ API field description:
 Field Name | DataType | Description | Validation
 ---------- | -------- | ----------- | ----------
 mobilenos| List\<string\> | List of mobile nos.(datatype of mobile no is string) to be blocked. | Required. Length>=1 and Length<=100
-reason| string | reason for blocking. | Optional. Length<=250
+reason| string | reason for blocking. | Optional. Length<=200
 
 ```json
 { 
@@ -39,7 +39,7 @@ API field description:
 Field Name | DataType | Description | Validation
 ---------- | -------- | ----------- | ----------
 mobilenos| List\<string\> | List of mobile nos.(datatype of mobile no is string) to be blocked. | Required. Length>=1 and Length<=100
-reason| string | reason for unblocking. | Optional. Length<=250
+reason| string | reason for unblocking. | Optional. Length<=200
 
 ```json
 { 
