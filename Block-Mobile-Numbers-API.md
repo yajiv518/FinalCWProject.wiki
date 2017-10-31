@@ -4,7 +4,7 @@
 
 Method: PUT/api/blockmobile/
 
-Send content type as text/JSON in the body of HTTP request. In header add key="source" and value="\<to be decide by CT team\>".(length of value must be less than or equal to 25 character)
+Send content type as text/JSON in the body of HTTP request. In header add key="source" and value="\<to be decide by CT team\>".(length of value must be less than or equal to 30 character)
 
 API field description:
 
@@ -32,7 +32,7 @@ ResponseCode   |   Response
 
 Method: DELETE/api/blockmobile/
 
-Send content type as text/JSON in the body of HTTP request. In header add key="source" and value="\<to be decide by CT team\>".
+Send content type as text/JSON in the body of HTTP request. In header add key="source" and value="\<to be decide by CT team\>".(length of value must be less than or equal to 30 character)
 
 API field description:
 
