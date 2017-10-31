@@ -4,7 +4,7 @@
 
 Method: DELETE/api/verifiedmobile/
 
-Send content type as text/JSON in the body of HTTP request. In header add key="source" and value="\<to be decide by CT team\>".(length of value must be less than or equal to 25 character).
+Send content type as text/JSON in the body of HTTP request. In header add key="source" and value="\<to be decide by CT team\>".(length of value must be less than or equal to 30 character).
 
 API field description:
 
