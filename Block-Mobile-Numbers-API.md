@@ -52,5 +52,5 @@ reason| string | reason for unblocking. | Optional. Length<=200
 ResponseCode   |   Response
 ----------   |   --------    
 200| Successfully Deleted.
-400| "Message":"The request is invalid.","ModelState":{"mobilePanelInputs.mobilenos[x]":["Input string '123456df' is not a valid number. Path 'mobilenos[x]', line 2, position 68."],"mobilePanelInputs.MobileNos[x]":["mobile no is not in the correct format."],"mobilePanelInputs.MobileNos":["'Mobile Nos' should not be empty."],"mobilePanelInputs.MobileNos":["List should not contain more than 100 mobile nos."]}
+400| "Message":"The request is invalid.","ModelState":{"blockMobileInputs.MobileNos[x]":["mobile no is not in the correct format."],"blockMobileInputs.MobileNos":["'Mobile Nos' should not be empty."],"blockMobileInputs.MobileNos":["List should not contain more than 100 mobile nos."],"Input":["mobileInputs can not be null"]}
 500| Internal Server Error
