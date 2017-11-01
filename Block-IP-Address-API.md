@@ -24,7 +24,7 @@ reason| string | reason for blocking. | Optional. Length<=200
 ResponseCode   |   Response
 ----------   |   --------    
 200| Successfully Inserted.
-400| "Message":"The request is invalid.","ModelState":{"blockIpInputs.IpAddresses[x]":["172.16.sd2.214 is not correct IpAddress format."],"blockIpInputs.IpAddresses":["'Ip Addresses' should not be empty."],"blockIpInputs.IpAddresses":["List should not contain more than 20 ip addresses."],"Input":["BlockIpInputs can not be null"]}
+400| "Message":"The request is invalid.","ModelState":{"blockIpInputs.IpAddresses[x]":["172.16.sd2.214 is not correct IpAddress format."],"blockIpInputs.IpAddresses":["'Ip Addresses' should not be empty."],"blockIpInputs.IpAddresses":["List should not contain more than 20 ip addresses."],"Input":["Request body should not be null"]}
 500| Internal Server Error
 
 
@@ -52,5 +52,5 @@ reason| string | reason for unblocking. | Optional. Length<=200
 ResponseCode   |   Response
 ----------   |   --------    
 200| Successfully Deleted.
-400| "Message":"The request is invalid.","ModelState":{"blockIpInputs.IpAddresses[x]":["172.16.sd2.214 is not correct IpAddress format."],"blockIpInputs.IpAddresses":["'Ip Addresses' should not be empty."],"blockIpInputs.IpAddresses":["List should not contain more than 20 ip addresses."],"Input":["BlockIpInputs can not be null"]}
+400| "Message":"The request is invalid.","ModelState":{"blockIpInputs.IpAddresses[x]":["172.16.sd2.214 is not correct IpAddress format."],"blockIpInputs.IpAddresses":["'Ip Addresses' should not be empty."],"blockIpInputs.IpAddresses":["List should not contain more than 20 ip addresses."],"Input":["Request body should not be null"]}
 500| Internal Server Error
