@@ -2,7 +2,7 @@
 
 ### IP Addresses Insert
 
-Method: PUT/api/blockip/
+Method: PUT/api/blockedips/
 
 Send content type as text/JSON in the body of HTTP request. In header add key="source" and value="\<to be decide by CT team\>".(length of value must be less than or equal to 30 character)
 
@@ -23,14 +23,14 @@ reason| string | reason for blocking. | Optional. Length<=200
 
 ResponseCode   |   Response
 ----------   |   --------    
-200| Successfully Inserted.
-400| "Message":"The request is invalid.","ModelState":{"blockIpInputs.IpAddresses[x]":["172.16.sd2.214 is not correct IpAddress format."],"blockIpInputs.IpAddresses":["'Ip Addresses' should not be empty."],"blockIpInputs.IpAddresses":["List should not contain more than 20 ip addresses."],"Input":["Request body should not be null"]}
+200| IPs successfully blocked.
+400| "Message":"The request is invalid.","ModelState":{"inputs.IpAddresses[x]":["172.16.sd2.214 is not correct IpAddress format."],"inputs.IpAddresses":["'Ip Addresses' should not be empty."],"inputs.IpAddresses":["List should not contain more than 20 ip addresses."],"Input":["Request body should not be null"]}
 500| Internal Server Error
 
 
 ### Mobile-Number Delete
 
-Method: DELETE/api/blockip/
+Method: DELETE/api/blockedips/
 
 Send content type as text/JSON in the body of HTTP request. In header add key="source" and value="\<to be decide by CT team\>".(length of value must be less than or equal to 30 character)
 
@@ -51,6 +51,6 @@ reason| string | reason for unblocking. | Optional. Length<=200
 
 ResponseCode   |   Response
 ----------   |   --------    
-200| Successfully Deleted.
-400| "Message":"The request is invalid.","ModelState":{"blockIpInputs.IpAddresses[x]":["172.16.sd2.214 is not correct IpAddress format."],"blockIpInputs.IpAddresses":["'Ip Addresses' should not be empty."],"blockIpInputs.IpAddresses":["List should not contain more than 20 ip addresses."],"Input":["Request body should not be null"]}
+200| IPs successfully unblocked.
+400| "Message":"The request is invalid.","ModelState":{"inputs.IpAddresses[x]":["172.16.sd2.214 is not correct IpAddress format."],"inputs.IpAddresses":["'Ip Addresses' should not be empty."],"inputs.IpAddresses":["List should not contain more than 20 ip addresses."],"Input":["Request body should not be null"]}
 500| Internal Server Error
