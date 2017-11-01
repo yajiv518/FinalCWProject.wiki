@@ -22,5 +22,5 @@ mobilenos| List\<string\> | List of mobile nos.(datatype of mobile no is string)
 ResponseCode   |   Response
 ----------   |   --------    
 200| Successfully changed the status of given Mobile Nos to 'Unverified'.
-400| "Message":"The request is invalid.","ModelState":{"mobileUnverificationInputs.MobileNos[x]":["mobile no is not in the correct format."],"mobileUnverificationInputs.MobileNos":["'Mobile Nos' should not be empty."],"mobileUnverificationInputs.MobileNos":["List should not contain more than 100 mobile nos."],"Input":["mobileUnverificationInputs can not be null"]}
+400| "Message":"The request is invalid.","ModelState":{"mobileUnverificationInputs.MobileNos[x]":["mobile no is not in the correct format."],"mobileUnverificationInputs.MobileNos":["'Mobile Nos' should not be empty."],"mobileUnverificationInputs.MobileNos":["List should not contain more than 100 mobile nos."],"Input":["Request body should not be null"]}
 500| Internal Server Error
