@@ -24,7 +24,7 @@ reason| string | reason for blocking. | Optional. Length<=200
 ResponseCode   |   Response
 ----------   |   --------    
 200| Successfully Inserted.
-400| "Message":"The request is invalid.","ModelState":{"blockMobileInputs.MobileNos[x]":["mobile no is not in the correct format."],"blockMobileInputs.MobileNos":["'Mobile Nos' should not be empty."],"blockMobileInputs.MobileNos":["List should not contain more than 100 mobile nos."],"Input":["mobileInputs can not be null"]}
+400| "Message":"The request is invalid.","ModelState":{"blockMobileInputs.MobileNos[x]":["mobile no is not in the correct format."],"blockMobileInputs.MobileNos":["'Mobile Nos' should not be empty."],"blockMobileInputs.MobileNos":["List should not contain more than 100 mobile nos."],"Input":["Request body should not be null"]}
 500| Internal Server Error
 
 
@@ -52,5 +52,5 @@ reason| string | reason for unblocking. | Optional. Length<=200
 ResponseCode   |   Response
 ----------   |   --------    
 200| Successfully Deleted.
-400| "Message":"The request is invalid.","ModelState":{"blockMobileInputs.MobileNos[x]":["mobile no is not in the correct format."],"blockMobileInputs.MobileNos":["'Mobile Nos' should not be empty."],"blockMobileInputs.MobileNos":["List should not contain more than 100 mobile nos."],"Input":["mobileInputs can not be null"]}
+400| "Message":"The request is invalid.","ModelState":{"blockMobileInputs.MobileNos[x]":["mobile no is not in the correct format."],"blockMobileInputs.MobileNos":["'Mobile Nos' should not be empty."],"blockMobileInputs.MobileNos":["List should not contain more than 100 mobile nos."],"Input":["Request body should not be null"]}
 500| Internal Server Error
