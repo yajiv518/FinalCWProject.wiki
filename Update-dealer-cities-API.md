@@ -17,7 +17,7 @@ cityids| List\<int\>| List of city ids. | Required. Length<=50
   "cityids":[1,2,3,4,5]
 }
 ```
-## Response
+### Response
 
 ResponseCode   |   Response
 ----------   |   --------    
