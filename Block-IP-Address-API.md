@@ -28,7 +28,7 @@ ResponseCode   |   Response
 500| Internal Server Error
 
 
-### Mobile-Number Delete
+### IP Addresses Delete
 
 Method: DELETE/api/blockedips/
 
