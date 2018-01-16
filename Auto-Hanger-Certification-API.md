@@ -3,6 +3,7 @@
 ### AutoHanger Certification Insert/Update
 
 Request Url format: PUT/api/stocks/{stockId}/certification/
+
 Request Url Sample: PUT/api/stocks/1234/certification/
 
 Send content type as text/JSON in the body of HTTP request
